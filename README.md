@@ -88,7 +88,7 @@ A contribution from **SamoTech/skills-tree** was selected for the [XERJ Corpus H
 - Explore reusable [systems](systems/) and [blueprints](blueprints/).
 
 <!-- HIGHLIGHTS_START -->
-## 📆 This Week's Highlights — November 27, 2026
+## 📆 This Week's Highlights — November 30, 2026
 
 ### 🔥 Most Active Skills
 - **Code Dependency Auditor** — 2 PRs
