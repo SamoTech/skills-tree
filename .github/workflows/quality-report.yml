@@ -28,12 +28,12 @@ concurrency:
   queue: max
   cancel-in-progress: false
 
-permissions:
-  contents: write
-  pull-requests: write
+permissions: {}
 
 jobs:
   enforce:
+    permissions:
+      contents: read
     name: Block new stubs in PRs
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
@@ -65,13 +65,17 @@ jobs:
 
 
   publish:
+    permissions:
+      contents: write
+      pull-requests: write
     name: Regenerate QUALITY-REPORT.md
-    if: github.event_name != 'pull_request' && (github.event_name != 'pull_request_target' || github.event.pull_request.merged == true)
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && (github.event_name != 'pull_request_target' || github.event.pull_request.merged == true)
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
+          ref: main
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0
       - name: Set up Python
