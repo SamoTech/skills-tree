@@ -4,6 +4,7 @@ category: 16-domain-specific
 level: intermediate
 stability: stable
 description: "Query public-health reference topics, WHO Asia-Pacific clinical/nutrition calculators, and multilingual health guides via the zero-auth read-only Health Vietnam MCP endpoint and SKILL.md suite."
+related: [a2a-remote-agent-tool-invocation, agent-skills-open-standard-package-usage]
 related_skills:
   - 07-tool-use/a2a-remote-agent-tool-invocation.md
   - 07-tool-use/agent-skills-open-standard-package-usage.md
