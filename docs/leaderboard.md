@@ -1,17 +1,15 @@
 # 🏆 Contributors Leaderboard
 
-> Last updated: 2026-12-15  
+> Last updated: 2026-12-28  
 > Counts merged PRs that added or improved a skill file.
 
 ## Last 30 days
-| Rank | Contributor | Merged PRs |
-|------|-------------|------------|
-| 🥇 | [@SamoTech](https://github.com/SamoTech) | 9 |
+_No contributions yet._
 
 ## Last 90 days
 | Rank | Contributor | Merged PRs |
 |------|-------------|------------|
-| 🥇 | [@SamoTech](https://github.com/SamoTech) | 116 |
+| 🥇 | [@SamoTech](https://github.com/SamoTech) | 108 |
 
 ## All time (past 12 months)
 | Rank | Contributor | Merged PRs |
